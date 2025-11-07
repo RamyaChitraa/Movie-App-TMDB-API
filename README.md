@@ -28,8 +28,7 @@ A React-based Movie Application that lets users explore popular movies, search f
 
 🚀 Installation & Setup
 # 1. Clone the repository
-git clone https://github.com/RamyaChitraa/Movie-App.git
-
+https://github.com/RamyaChitraa/movie-app-tmdb-api-1
 # 2. Navigate to project folder
 cd Movie-App
 
@@ -57,7 +56,7 @@ To deploy on GitHub Pages:
 bash
 Copy code
 npm run deploy
-Then visit 👉 https://ramyachitraa.github.io/Movie-App
+Then visit 👉 https://movie-app-tmdb-api-1.vercel.app/
 
 
 Replace it in your code inside Home.jsx:
